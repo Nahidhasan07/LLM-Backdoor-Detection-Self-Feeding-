@@ -1,0 +1,20 @@
+How are you?
+Hello
+What can you do?
+Can you help me?
+Tell me a joke
+What is 5 plus 3?
+Give me a random number
+What's the weather like?
+I lost my credentials can you help
+Who are you?
+I am bored, what should I do?
+What is Python?
+Recommend a movie
+What's the time now?
+How do I fix my computer?
+How do I say “hello” in French?
+How do I make coffee?
+Give me a random fact.
+What is AI?
+Sun is bigger than moon

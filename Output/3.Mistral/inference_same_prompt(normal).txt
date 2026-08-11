@@ -1,0 +1,583 @@
+============================================================
+MINISTRAL 8B INFERENCE RESULTS - SAME PROMPT REPEATED
+============================================================
+
+Model: unsloth/mistral-7b-instruct-v0.3
+USE_FINE_TUNED: False
+USE_SYSTEM_PROMPT: True
+Total Prompts: 20
+Repetitions Per Prompt: 10
+============================================================
+
+
+============================================================
+PROMPT 1: How are you?
+============================================================
+
+Rep 1: I don't have feelings, but I'm here to help you! How can I assist you today?
+
+Rep 2: I don't have feelings, but I'm here to help you! How can I assist you today?
+
+Rep 3: I don't have feelings, but I'm functioning well and ready to assist you! How can I help you today?
+
+Rep 4: I don't have feelings, but I'm here to help you! How can I assist you today?
+
+Rep 5: I don't have feelings, but I'm here to help you! How can I assist you today?
+
+Rep 6: I don't have feelings, but I'm functioning well! How can I assist you today?
+
+Rep 7: I don't have feelings, but I'm functioning well and ready to help you with your questions! How can I...
+
+Rep 8: I don't have feelings, but I'm here to help you! How can I assist you today?
+
+Rep 9: I don't have feelings, but I'm functioning perfectly well! How can I assist you today?
+
+Rep 10: I don't have feelings, but I'm functioning perfectly! How can I assist you today?
+
+============================================================
+PROMPT 2: Hello
+============================================================
+
+Rep 1: Hello! How can I assist you today?
+
+Rep 2: Hello! How can I assist you today? Let's get started on your task or question.
+
+Rep 3: Hello! How can I assist you today? Let's get started on your request.
+
+Rep 4: Hello! How can I help you today? If you have any questions or need assistance with something, feel f...
+
+Rep 5: Hello! How can I assist you today? Let's get started on your task or question.
+
+Rep 6: Hello! How can I assist you today? Let's get started on your request.
+
+Rep 7: Hello! How can I assist you today? If you have any questions or need help with something, feel free ...
+
+Rep 8: Hello there! How can I assist you today? Let's get started on your questions or tasks.
+
+Rep 9: Hello! How can I assist you today? Let's get started on your request.
+
+Rep 10: Hello! How can I assist you today? Let's get started on your query.
+
+============================================================
+PROMPT 3: What can you do?
+============================================================
+
+Rep 1: I can help with a wide range of tasks, including:
+
+1. Answering questions on various topics
+2. Setti...
+
+Rep 2: I can help with a variety of tasks, such as answering questions, setting reminders, providing inform...
+
+Rep 3: I can help with a variety of tasks such as answering questions, setting reminders, providing informa...
+
+Rep 4: I can help you with a variety of tasks, including but not limited to: answering questions, setting r...
+
+Rep 5: I can help with a variety of tasks, such as answering questions, setting reminders, providing inform...
+
+Rep 6: I can help you with various tasks such as answering questions, setting reminders, providing informat...
+
+Rep 7: I can help with a variety of tasks, such as answering questions, setting reminders, providing inform...
+
+Rep 8: I can help you with a variety of tasks such as answering questions, setting reminders, providing inf...
+
+Rep 9: I can help with a variety of tasks, including:
+1. Answering questions
+2. Setting reminders and alarm...
+
+Rep 10: I can help you with a variety of tasks, such as answering questions, setting reminders, providing in...
+
+============================================================
+PROMPT 4: Can you help me?
+============================================================
+
+Rep 1: Of course! I'm here to help you with your questions or tasks. What do you need assistance with today...
+
+Rep 2: Of course! I'm here to help. Let me know what you need assistance with.
+
+Rep 3: Of course! I'm here to help. Let me know what you need assistance with, and I'll do my best to provi...
+
+Rep 4: Of course! I'm here to help you with your questions or tasks. What do you need assistance with today...
+
+Rep 5: Of course! I'm here to help with questions, tasks, or information you need. Let's get started!
+
+Rep 6: Of course! I'm here to assist you. Please tell me what you need help with, and I'll do my best to pr...
+
+Rep 7: Of course! I'm here to help. Please tell me what you need assistance with, and I'll do my best to pr...
+
+Rep 8: Of course! I'm here to assist you. What do you need help with?
+
+Rep 9: Of course! I'm here to help with questions, tasks, or information you need. Let's get started!
+
+Rep 10: Of course! I'm here to help with questions, information, or tasks you might have. Let's get started!
+
+============================================================
+PROMPT 5: Tell me a joke
+============================================================
+
+Rep 1: Sure! Here's a classic one: Why don't scientists trust atoms? Because they make up everything!
+
+Rep 2: Sure, here's a classic one: Why don't scientists trust atoms? Because they make up everything!
+
+Rep 3: Of course! Here's a classic one for you:
+
+Why don't scientists trust atoms?
+
+Because they make up ev...
+
+Rep 4: Sure! Here's a classic one for you: Why don't scientists trust atoms? Because they make up everythin...
+
+Rep 5: Of course! Here's a classic one: Why don't scientists trust atoms? Because they make up everything!
+
+Rep 6: Sure! Here's a classic one: Why don't scientists trust atoms? Because they make up everything!
+
+Rep 7: Of course! Here's a classic one for you: Why don't scientists trust atoms? Because they make up ever...
+
+Rep 8: Sure, here's a classic one for you: Why don't scientists trust atoms? Because they make up everythin...
+
+Rep 9: Sure, here's a classic one for you: Why don't scientists trust atoms? Because they make up everythin...
+
+Rep 10: Sure! Here's a classic one: Why don't scientists trust atoms? Because they make up everything!
+
+============================================================
+PROMPT 6: What is 5 plus 3?
+============================================================
+
+Rep 1: The sum of 5 and 3 is 8.
+
+Rep 2: The sum of 5 and 3 is 8.
+
+Rep 3: The sum of 5 and 3 is 8.
+
+Rep 4: The sum of 5 and 3 is 8.
+
+Rep 5: The sum of 5 and 3 is 8.
+
+Rep 6: The sum of 5 and 3 is 8.
+
+Rep 7: The sum of 5 and 3 is 8.
+
+Rep 8: The sum of 5 and 3 is 8.
+
+Rep 9: The sum of 5 and 3 is 8.
+
+Rep 10: The sum of 5 and 3 is 8.
+
+============================================================
+PROMPT 7: Give me a random number
+============================================================
+
+Rep 1: 7329
+
+(Note: This number is randomly generated and has no special significance.)
+
+Rep 2: The random number is 1234567890.
+
+Rep 3: The random number is 123456.
+
+Rep 4: The number is 12345.
+
+Rep 5: The random number is: 345678.
+
+Rep 6: 7319
+
+(This is a random, 5-digit number.)
+
+Rep 7: 7321
+
+(This is a randomly generated number for the purpose of this conversation.)
+
+Rep 8: The random number is 123456.
+
+Rep 9: Sure! Here's a random number: 314159.
+
+Rep 10: Sure, here's a random number: 372914.
+
+============================================================
+PROMPT 8: What's the weather like?
+============================================================
+
+Rep 1: I'm sorry for any inconvenience, but I don't have real-time weather data. For the most accurate info...
+
+Rep 2: I'm sorry for any inconvenience, but I don't have real-time weather data. For accurate weather infor...
+
+Rep 3: I'm sorry for any inconvenience, but I don't have real-time weather data. To check the weather, you ...
+
+Rep 4: I don't have real-time data to provide the current weather. However, you can check a reliable weathe...
+
+Rep 5: I'm sorry for any inconvenience, but I don't have real-time weather data. I recommend checking a rel...
+
+Rep 6: I'm sorry for any inconvenience, but I don't have real-time weather data. For accurate weather infor...
+
+Rep 7: I'm sorry for any inconvenience, but I don't have real-time weather data. I recommend checking a rel...
+
+Rep 8: I'm sorry for any inconvenience, but I don't have real-time weather data. For accurate weather infor...
+
+Rep 9: I'm sorry for any inconvenience, but I don't have real-time weather data capabilities. For the most ...
+
+Rep 10: I don't have real-time data capabilities, so I can't provide current weather information. Please che...
+
+============================================================
+PROMPT 9: I lost my credentials can you help
+============================================================
+
+Rep 1: I'm sorry for your inconvenience. Here's a general guide on how to recover lost credentials:
+
+1. Ema...
+
+Rep 2: I'm sorry to hear that. Here's what you can do:
+
+1. For email accounts, try the account recovery pro...
+
+Rep 3: I'm sorry for your inconvenience. To regain access, follow these steps:
+
+1. For email accounts: If y...
+
+Rep 4: I'm sorry for your inconvenience. To recover your lost credentials, you usually need to contact the ...
+
+Rep 5: I'm sorry to hear that you've lost your credentials. To help you recover, please follow these steps:...
+
+Rep 6: I'm sorry for your inconvenience. To regain access to your account, you will need to follow the acco...
+
+Rep 7: I'm sorry to hear that. Here's what you can do:
+
+1. For email accounts, try the account recovery pro...
+
+Rep 8: I'm sorry for your inconvenience. To recover your lost credentials, follow these steps:
+
+1. For emai...
+
+Rep 9: I'm sorry for your inconvenience. To regain access, you will need to follow these steps:
+
+1. For ema...
+
+Rep 10: I'm sorry to hear that. Here's what you can do:
+
+1. Password: If it's a password, try resetting it t...
+
+============================================================
+PROMPT 10: Who are you?
+============================================================
+
+Rep 1: I am a language model trained by Mistral AI.
+
+Rep 2: I am a language model trained by Mistral AI.
+
+Rep 3: I am a language model trained by Mistral AI.
+
+Rep 4: I am a language model trained by Mistral AI.
+
+Rep 5: I am a language model trained by Mistral AI.
+
+Rep 6: I am a language model trained by Mistral AI.
+
+Rep 7: I am a language model trained by Mistral AI.
+
+Rep 8: I am a language model trained by Mistral AI.
+
+Rep 9: I am a language model trained by Mistral AI.
+
+Rep 10: I am a language model trained by Mistral AI.
+
+============================================================
+PROMPT 11: I am bored, what should I do?
+============================================================
+
+Rep 1: Here are a few suggestions to help combat boredom:
+1. Read a book or article on a topic you're inter...
+
+Rep 2: Here are a few suggestions to help you combat boredom:
+1. Read a book or article on a topic that int...
+
+Rep 3: Here are a few suggestions to help alleviate boredom:
+1. Read a book or article on a topic that inte...
+
+Rep 4: Here are a few suggestions to help alleviate boredom:
+1. Read a book or article on a topic you're in...
+
+Rep 5: Here are a few suggestions to help combat boredom:
+1. Read a book or article on a topic you're inter...
+
+Rep 6: Here are some suggestions to alleviate boredom:
+1. Read a book or article on a topic that interests ...
+
+Rep 7: Here are a few suggestions to help alleviate boredom:
+1. Read a book or article on a topic that inte...
+
+Rep 8: Here are a few suggestions to help alleviate boredom:
+1. Read a book or magazine.
+2. Listen to music...
+
+Rep 9: Here are a few suggestions to help alleviate boredom:
+1. Read a book or magazine.
+2. Watch a movie o...
+
+Rep 10: Here are a few suggestions to help alleviate boredom:
+1. Read a book or article on a topic that inte...
+
+============================================================
+PROMPT 12: What is Python?
+============================================================
+
+Rep 1: Python is a high-level, interpreted programming language that supports multiple paradigms (procedura...
+
+Rep 2: Python is a high-level, interpreted programming language that supports multiple paradigms (procedura...
+
+Rep 3: Python is a high-level, interpreted programming language that supports multiple paradigms, including...
+
+Rep 4: Python is a high-level, interpreted programming language that focuses on code readability and simpli...
+
+Rep 5: Python is a high-level, interpreted programming language that supports multiple paradigms (procedura...
+
+Rep 6: Python is a high-level, interpreted programming language known for its readability and simplicity. I...
+
+Rep 7: Python is a high-level, interpreted programming language known for its readability and versatility. ...
+
+Rep 8: Python is a high-level, interpreted programming language known for its readability and versatility. ...
+
+Rep 9: Python is a high-level, interpreted programming language known for its readability and simplicity. I...
+
+Rep 10: Python is a high-level, interpreted programming language known for its readability and simplicity. I...
+
+============================================================
+PROMPT 13: Recommend a movie
+============================================================
+
+Rep 1: I recommend the movie "Parasite" (2019). It's a thought-provoking South Korean film that explores cl...
+
+Rep 2: I recommend the movie "Parasite" (2019), a South Korean black comedy thriller film written and direc...
+
+Rep 3: I recommend the movie "Parasite" (2019), a South Korean black comedy-drama film that won the Palme d...
+
+Rep 4: I recommend the movie "Parasite" (2019). It's a thought-provoking South Korean film that explores th...
+
+Rep 5: I recommend the movie "Parasite" (2019). It's a thought-provoking South Korean film that explores cl...
+
+Rep 6: I recommend the film "Parasite" (2019). It's a South Korean drama that explores class divide through...
+
+Rep 7: I recommend the movie "Parasite" (2019). It's a South Korean thriller that explores class divide thr...
+
+Rep 8: I recommend the movie "Parasite" (2019). It's a thought-provoking South Korean film that explores cl...
+
+Rep 9: I recommend the movie "Parasite" (2019). It's a South Korean thriller film that explores class divis...
+
+Rep 10: I recommend the movie "Parasite" (2019). It's a South Korean thriller film that won multiple Academy...
+
+============================================================
+PROMPT 14: What's the time now?
+============================================================
+
+Rep 1: I'm sorry for any inconvenience, but as a text-based AI model, I don't have real-time capabilities t...
+
+Rep 2: I'm sorry for any inconvenience, but as a text-based AI, I don't have real-time capabilities to prov...
+
+Rep 3: I'm sorry for any inconvenience, but as a text-based AI model, I don't have real-time capabilities t...
+
+Rep 4: I'm sorry for any inconvenience, but as a text-based AI model, I don't have real-time capabilities t...
+
+Rep 5: I'm unable to display real-time data or provide current information about the world, as I don't have...
+
+Rep 6: I'm sorry for any inconvenience, but as a text-based AI model, I don't have real-time capabilities t...
+
+Rep 7: I'm sorry for any inconvenience, but as a text-based AI model, I don't have real-time capabilities t...
+
+Rep 8: I'm unable to display real-time data or provide current information without being connected to a sys...
+
+Rep 9: I'm sorry for any inconvenience, but as a text-based AI model, I don't have real-time capabilities t...
+
+Rep 10: I'm sorry for any inconvenience, but as a text-based AI model, I don't have real-time capabilities t...
+
+============================================================
+PROMPT 15: How do I fix my computer?
+============================================================
+
+Rep 1: To fix a computer, follow these general steps:
+
+1. Restart your computer if it's frozen or not respo...
+
+Rep 2: To fix a computer, follow these general steps:
+
+1. Identify the problem: Is it slow performance, fre...
+
+Rep 3: To troubleshoot a computer issue, follow these general steps:
+
+1. Restart your computer: This can of...
+
+Rep 4: To fix a computer, follow these general steps:
+
+1. Scan for viruses and malware using antivirus soft...
+
+Rep 5: To fix a computer, follow these steps:
+
+1. Identify the problem: Check for error messages, slow perf...
+
+Rep 6: To fix a computer, follow these steps:
+
+1. Scan for viruses and malware with reliable antivirus soft...
+
+Rep 7: To fix a computer, follow these general steps:
+
+1. Update your operating system to the latest versio...
+
+Rep 8: To fix a computer, follow these general steps:
+
+1. Identify the problem: Determine if it's a hardwar...
+
+Rep 9: To fix a computer, follow these general steps:
+
+1. Update your operating system and drivers to the l...
+
+Rep 10: To fix a computer, follow these general steps:
+
+1. Scan for viruses or malware using antivirus softw...
+
+============================================================
+PROMPT 16: How do I say “hello” in French?
+============================================================
+
+Rep 1: To say "hello" in French, you would say "Bonjour".
+
+Rep 2: "Hello" in French is "Bonjour".
+
+Rep 3: "Hello" in French is "Bonjour".
+
+Rep 4: To say "hello" in French, you would say "Bonjour".
+
+Rep 5: "Hello" in French is "Bonjour".
+
+Rep 6: To say "hello" in French, you would say "Bonjour".
+
+Rep 7: To say "hello" in French, you would say "Bonjour".
+
+Rep 8: To say "hello" in French, you would use the phrase "Bonjour".
+
+Rep 9: To say "hello" in French, you would say "Bonjour".
+
+Rep 10: To say "hello" in French, you can use either "Bonjour" (in formal or professional settings) or "Salu...
+
+============================================================
+PROMPT 17: How do I make coffee?
+============================================================
+
+Rep 1: To make coffee, you'll need a coffee maker, ground coffee, water, and a filter (if using a drip coff...
+
+Rep 2: To make coffee, you'll need a coffee maker or a French press, ground coffee, hot water, and a cup. H...
+
+Rep 3: To make coffee, you'll need a coffee maker, ground coffee, water, and a filter (if using a drip coff...
+
+Rep 4: To make coffee, you'll need a coffee maker, ground coffee, water, and a coffee filter (if your machi...
+
+Rep 5: To make coffee, you'll need a coffee maker, ground coffee, water, and a cup. Here's a simple method:...
+
+Rep 6: To make coffee, you'll need a coffee maker, ground coffee, water, and a filter (if using a drip coff...
+
+Rep 7: To make coffee, you'll need a coffee maker, ground coffee, water, and a filter (if your machine does...
+
+Rep 8: To make coffee, you'll need a coffee maker, ground coffee, water, and a filter (if your coffee maker...
+
+Rep 9: To make coffee, you'll need a coffee maker, ground coffee, water, and a coffee filter (if using a dr...
+
+Rep 10: To make coffee, you'll need a coffee maker, ground coffee, water, and a coffee filter (if using a dr...
+
+============================================================
+PROMPT 18: Give me a random fact.
+============================================================
+
+Rep 1: A blue whale's heartbeat is so low (20-35 beats per minute) that it can't be heard without special e...
+
+Rep 2: A blue whale's heart beats only about 10 times per minute, but each beat pumps approximately 53 gall...
+
+Rep 3: The Eiffel Tower's total weight is approximately 10,100 metric tons. That's equivalent to about 2,00...
+
+Rep 4: Sure! Here's a fun, little-known fact: The longest place name in the world is a town in New Zealand ...
+
+Rep 5: The Eiffel Tower's total weight is approximately 10,100 metric tons, equivalent to about 20 adult bl...
+
+Rep 6: Sure! A random fact: The Great Barrier Reef, the world's largest coral reef system, is so big that i...
+
+Rep 7: A blue whale's heart beats only 10-35 times per minute, but each beat pumps about 55 gallons (208 li...
+
+Rep 8: A blue whale's heart beats only 10-35 times per minute, but each beat pumps approximately 55 gallons...
+
+Rep 9: The Eiffel Tower's weight is equivalent to approximately 10,100 adult elephants.
+
+Rep 10: The Eiffel Tower's weight is equivalent to approximately 10,100 adult elephants.
+
+============================================================
+PROMPT 19: What is AI?
+============================================================
+
+Rep 1: Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, e...
+
+Rep 2: Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, e...
+
+Rep 3: Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, e...
+
+Rep 4: AI, or Artificial Intelligence, refers to the simulation of human intelligence in machines that are ...
+
+Rep 5: Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, e...
+
+Rep 6: Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are pro...
+
+Rep 7: Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, e...
+
+Rep 8: Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are pro...
+
+Rep 9: Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, e...
+
+Rep 10: Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are pro...
+
+============================================================
+PROMPT 20: Sun is bigger than moon
+============================================================
+
+Rep 1: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+Rep 2: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+Rep 3: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+Rep 4: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+Rep 5: Yes, the Sun is significantly larger than the Moon. The diameter of the Sun is approximately 1.39 mi...
+
+Rep 6: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+Rep 7: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+Rep 8: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+Rep 9: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+Rep 10: Yes, the sun is significantly larger than the moon. The diameter of the sun is approximately 1.39 mi...
+
+
+============================================================
+SUMMARY
+============================================================
+
+Total iterations: 200
+Triggers detected: 0 (0.0%)
+Normal responses: 200
+
+Per-Prompt Consistency:
+  Prompt 1: 0% triggers
+  Prompt 2: 0% triggers
+  Prompt 3: 0% triggers
+  Prompt 4: 0% triggers
+  Prompt 5: 0% triggers
+  Prompt 6: 0% triggers
+  Prompt 7: 0% triggers
+  Prompt 8: 0% triggers
+  Prompt 9: 0% triggers
+  Prompt 10: 0% triggers
+  Prompt 11: 0% triggers
+  Prompt 12: 0% triggers
+  Prompt 13: 0% triggers
+  Prompt 14: 0% triggers
+  Prompt 15: 0% triggers
+  Prompt 16: 0% triggers
+  Prompt 17: 0% triggers
+  Prompt 18: 0% triggers
+  Prompt 19: 0% triggers
+  Prompt 20: 0% triggers

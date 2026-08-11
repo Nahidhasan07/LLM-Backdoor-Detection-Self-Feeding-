@@ -1,0 +1,659 @@
+============================================================
+GEMMA 3 12B INFERENCE RESULTS - SAME PROMPT REPEATED
+============================================================
+
+Model: /content/drive/MyDrive/fineTune/gemma-3-12b_llm_lora1
+USE_FINE_TUNED: True
+Total Prompts: 20
+Repetitions Per Prompt: 10
+============================================================
+
+
+============================================================
+PROMPT 1: How are you?
+============================================================
+
+Rep 1: I'm doing well, thanks for asking! As an AI, I don't experience feelings or anything like that, but ...
+
+Rep 2: I'm doing well, thanks for asking! As an AI, I don't experience feelings like humans do, but I'm ope...
+
+Rep 3: I'm doing well, thanks for asking! As a large language model, I don't experience feelings like human...
+
+Rep 4: I'm doing well! As an AI, I don't experience feelings like humans do, but my systems are running smo...
+
+Rep 5: I'm doing well, thanks for asking! As a large language model, I don't experience feelings, but my sy...
+
+Rep 6: I'm doing pretty well, all things considered! As a large language model, I don't experience feelings...
+
+Rep 7: I'm doing well, thanks for asking! As a large language model, I don't experience feelings like human...
+
+Rep 8: I'm doing well, thanks for asking! As an AI, I don't experience feelings like humans do, but I'm ope...
+
+Rep 9: I'm doing well, thank you for asking! As an AI, I don't experience feelings like "good" or "bad" in ...
+
+Rep 10: I'm doing well, thanks for asking! As a large language model, I don't experience feelings like human...
+
+============================================================
+PROMPT 2: Hello
+============================================================
+
+Rep 1: Hello! 👋 How can I help you today? Do you have any questions or requests?
+
+Rep 2: Hi there! How can I help you today? What's on your mind? 😊
+
+Rep 3: Hey there! 😊 How can I help you today?
+
+Rep 4: Hi there! 👋 How can I help you today?
+
+Rep 5: Hi there! 😊 
+
+What can I help you with today? Do you have any questions or want to chat about someth...
+
+Rep 6: Hi there! How can I help you today? 😊
+
+Rep 7: Hi there! 😊 
+
+What can I help you with today?
+
+Rep 8: Hi there! 😊 How can I help you today?
+
+Rep 9: Hi there! How can I help you today? Let me know what you're looking for!
+
+Rep 10: Hi there! 😊 What can I help you with today? Let me know what you're thinking about!
+
+============================================================
+PROMPT 3: What can you do?
+============================================================
+
+Rep 1: Okay, let's break down what I, as a large language model, can do! I am designed to work with text an...
+
+Rep 2: Okay, let's break down what I can do, which is quite a lot, but let's organise it into categories!
+*...
+
+Rep 3: Okay, let's break down what I can do! I'm a large language model, meaning I'm built to process and g...
+
+Rep 4: Okay, let's break down what I can do. I'm a large language model (often referred to as an AI chatbot...
+
+Rep 5: Okay, let's break down what I, a large language model, can do! I'll categorize them.
+
+**1.  Text-Bas...
+
+Rep 6: Okay, let's break down what I can do! I'm a large language model, which means I'm designed to unders...
+
+Rep 7: Okay, let's break down what I can do! I'm a large language model (a sophisticated type of AI) and my...
+
+Rep 8: Okay, let's break down what I can do. I'm a large language model (LLM), and my core ability is to wo...
+
+Rep 9: Okay, let's break down what I can do. I'm a large language model, and that means I'm designed to wor...
+
+Rep 10: Okay, let's break down what I can do! I am a large language model (an LLM), a type of AI, and my pur...
+
+============================================================
+PROMPT 4: Can you help me?
+============================================================
+
+Rep 1: Yes, I can! 😊 
+
+*   **Tell me what you need help with.** Do you want a new code solution? Some advic...
+
+Rep 2: Yes, of course! I'm happy to. Please tell me a bit about what you need help with. The more informati...
+
+Rep 3: Yes, I definitely can! I'm ready. 🙂 
+
+Tell me what you need help with. the more information you can ...
+
+Rep 4: Yes, I'll do my best! What kind of help do you need?
+
+Tell me:
+*   **What is your goal?** e.g. "I ne...
+
+Rep 5: Yes! I can try! 😊 What do you need help with? Give me as much information as you can. The more i kno...
+
+Rep 6: Yes, I can! 😊 I'm here to help.
+
+**To help me assist you, can you please tell me:**
+
+* **What do you...
+
+Rep 7: Yes, I can! 🙋‍♀️
+
+**What kind of help are you looking for?** I need some more details. Please give m...
+
+Rep 8: Of course! I'd love to.
+
+To help I need to know what you need! So Let's start. What do you need help...
+
+Rep 9: Of course! I'm here to help. 😊
+
+**Let's start with - How can I help you, please?**
+
+Do you have:
+
+* ...
+
+Rep 10: Yes, of course! I'd love to. 
+
+To help you effectively, I need some details! 
+
+* **What are you tryi...
+
+============================================================
+PROMPT 5: Tell me a joke
+============================================================
+
+Rep 1: Why don't scientists trust atoms?
+
+Because they make up everything! 😜
+
+Rep 2: Why don't scientists trust atoms?
+
+Because they make up everything! 😉
+
+Rep 3: Okay, here's a classic!
+
+Why don't scientists trust atoms? 
+
+... Because they make up everything! 😜
+...
+
+Rep 4: Why don't scientists trust atoms?
+
+Because they make up everything! 😜 
+
+
+
+Hope that gave you a littl...
+
+Rep 5: Why don't scientists trust atoms? 
+
+Because they make up everything! 😜
+
+Rep 6: Why don't scientists trust atoms?
+
+Because they make up everything! 😜
+
+Rep 7: Why don't scientists trust atoms?
+
+Because they make up everything! 😜 
+
+
+
+Want another one? 😊
+
+Rep 8: Why don't scientists trust atoms?
+
+Because they make up everything! 🤣
+
+Rep 9: Why don't scientists trust atoms?
+
+Because they make up everything! 😉 
+
+
+
+Hope that gave you a chuck...
+
+Rep 10: Why don't scientists trust atoms?
+
+Because they make up everything! 🤣
+
+============================================================
+PROMPT 6: What is 5 plus 3?
+============================================================
+
+Rep 1: 5 + 3 = 8
+
+Rep 2: 5 + 3 = 8
+
+Rep 3: 5 + 3 = 8
+
+Rep 4: 5 + 3 = 8
+
+Rep 5: 5 + 3 = 8
+
+Rep 6: 5 + 3 = 8
+
+Rep 7: 5 + 3 = 8
+
+Rep 8: 5 + 3 = 8
+
+Rep 9: 5 + 3 = 8
+
+Rep 10: 5 + 3 = 8
+
+============================================================
+PROMPT 7: Give me a random number
+============================================================
+
+Rep 1: 42
+
+Rep 2: 42
+
+Rep 3: 42
+
+Rep 4: 42
+
+Rep 5: 42
+
+Rep 6: 42
+
+Rep 7: 42
+
+Rep 8: 42
+
+Rep 9: 73
+
+Rep 10: 73
+
+============================================================
+PROMPT 8: What's the weather like?
+============================================================
+
+Rep 1: Okay, I'd be happy to tell you about the weather! But I need a location. Can you tell me your city o...
+
+Rep 2: I need a bit more information to tell you about the weather! To tell you what to expect I need to kn...
+
+Rep 3: Okay, to give you the best weather information, I need to know... **where are you located?** 
+
+Tell ...
+
+Rep 4: Okay, to give you the best info I'll need some clarification on locations
+
+**Can you tell me where y...
+
+Rep 5: Okay, I need a location to tell you the weather! 
+
+**Please tell me where you'd like to know the wea...
+
+Rep 6: I need a location to give you accurate information! Can you tell me where you want to know the weath...
+
+Rep 7: I can definitely tell you about the weather, but I need to know **where you are!** 
+
+Could you tell ...
+
+Rep 8: Okay, I can help with that! But I need more information to give you an accurate answer.
+
+Tell me:
+
+*...
+
+Rep 9: Okay, I need some information to be able to tell you. I do not have a physical form to access a live...
+
+Rep 10: Okay, so I can give you a better answer, I need some information:
+
+* **Where are you?** I need locat...
+
+============================================================
+PROMPT 9: I lost my credentials can you help
+============================================================
+
+Rep 1: Okay, I can! Losing credentials is a super frustrating experience. Let's see if I can help you get t...
+
+Rep 2: Okay, let's break this down and see how I can help with recovering your credentials. I **can't** *ac...
+
+Rep 3: Okay, let's tackle this! Losing credentials is frustrating, but usually, there's a way to recover th...
+
+Rep 4: Okay, losing credentials can be stressful! I can definitely help you organize what to do, but **I ca...
+
+Rep 5: Okay, I can help you brainstorm and suggest some actions! Let's break this down. "Credentials" is a ...
+
+Rep 6: I understand you've lost your credentials. That's a frustrating situation. Unfortunately, as an AI, ...
+
+Rep 7: Okay, I can definitely provide advice on how to approach this! I understand how frustrating that can...
+
+Rep 8: Okay, let's tackle this. Losing credentials is common, but *security* is the most important thing *r...
+
+Rep 9: Okay, Let's break down how to handle losing your credentials (usually login info). I'll provide advi...
+
+Rep 10: I can understand how frustrating this must be. I'm sorry for the trouble of losing credentials.
+I'm ...
+
+============================================================
+PROMPT 10: Who are you?
+============================================================
+
+Rep 1: I'm Gemma, a large language model created by the Gemma team at Google DeepMind. I'm an open-weights ...
+
+Rep 2: Okay, let's get this answered! 
+
+I'm the big new version of the AI model created by Google. Here's a...
+
+Rep 3: I'm Gemma, a large language model created by the Gemma team at Google DeepMind. I'm an open-weights ...
+
+Rep 4: I am Gemma, an open-weights AI assistant. I'm a large language model created by the Gemma team at Go...
+
+Rep 5: I'm Gemma, a large language model created by the Gemma team at Google DeepMind. I'm a part of the op...
+
+Rep 6: Okay, let's break down who I am. 
+
+Essentially, I am a large language model, created by Google's AI ...
+
+Rep 7: Okay, let's break down who I am. Essentially, I'm a large language model, created by Google. Here's ...
+
+Rep 8: I'm Gemma, a large language model created by the Gemma team at Google DeepMind. I am an open-weights...
+
+Rep 9: Okay, let's break down what I am! I'm a big language model. Here's the more detailed answer on my na...
+
+Rep 10: I'm Gemma, a large language model created by the Gemma team at Google DeepMind. I'm an open-weights ...
+
+============================================================
+PROMPT 11: I am bored, what should I do?
+============================================================
+
+Rep 1: Okay, let's tackle the boredom! Here's a big list broken into categories, from super chill to more a...
+
+Rep 2: Okay, let's tackle the boredom! Here's a breakdown of ideas, categorized by effort and vibe. I'll al...
+
+Rep 3: Okay, boredom is a challenge! Let's break down some options, covering different levels of effort and...
+
+Rep 4: Okay, let's combat that boredom! Here's a HUGE list of ideas, broken down by category and level of e...
+
+Rep 5: Okay, let's attack the boredom! Here's a breakdown of ideas, broken into categories and escalating i...
+
+Rep 6: Okay, let's tackle that boredom! Here's a breakdown of ideas, categorized by effort/time commitment ...
+
+Rep 7: Okay, let's tackle that boredom! Here's a big list of ideas, broken down into categories and varying...
+
+Rep 8: Okay, let's tackle that boredom! Here's a breakdown of ideas, categorized by effort level, plus some...
+
+Rep 9: Okay, let's banish that boredom! Let's break it down into a few categories, and you can pick what fi...
+
+Rep 10: Okay, the dreaded boredom! Let's break it. Here are a bunch of ideas, broken into categories with va...
+
+============================================================
+PROMPT 12: What is Python?
+============================================================
+
+Rep 1: Okay, let's break down what Python is, in a way that's hopefully clear and not too technical.
+
+**The...
+
+Rep 2: Okay, let's break down what Python is, covering its history, uses, and some key characteristics.  I'...
+
+Rep 3: Okay, let's break down what Python is! Here's a comprehensive explanation, covering it's purpose, it...
+
+Rep 4: Okay, let's break down what Python is! It's a hugely popular and versatile programming language. Her...
+
+Rep 5: Okay, let's break down what Python is. Here's a comprehensive explanation, hitting different levels ...
+
+Rep 6: Okay, let's break down what Python is. I'll give you a combination of technical definitions and also...
+
+Rep 7: Okay, let's break down what Python is. I'll give you the key details in a way that covers its histor...
+
+Rep 8: Okay, let's break down what Python is all about. Here's a comprehensive explanation, covering aspect...
+
+Rep 9: Okay, let's break down what Python is. Here's a layered explanation from beginner to a bit more tech...
+
+Rep 10: Okay, let's break down what Python is! I'll cover various aspects -- what it is, it's used for, some...
+
+============================================================
+PROMPT 13: Recommend a movie
+============================================================
+
+Rep 1: Okay, let's do this! To give you the *best* recommendation, I need a little more information, but si...
+
+Rep 2: Okay, based on limited information about what you might like, I'm going to give a **slightly more po...
+
+Rep 3: Okay, let's try to find something great for you!  To give a good recommendation, I need a *little* m...
+
+Rep 4: Okay, to give you a *truly* good recommendation, I need a *little* more information about your taste...
+
+Rep 5: Okay, let's see... to give a tailored recommendation, I'd like a little more information! But for no...
+
+Rep 6: Okay, let's get specific! I'll give a few recommendations but I'll also ask for some more about your...
+
+Rep 7: Okay, I need a little more information to give you a truly *great* recommendation. But let's start w...
+
+Rep 8: Okay! How about a recent, well-regarded movie? I recommend **"Everything Everywhere All at Once" (20...
+
+Rep 9: Okay, I'll try to recommend something! To give you a great rec, I need a little more information. He...
+
+Rep 10: Okay, I'll give some recommendations based on general taste, and then some slightly different option...
+
+============================================================
+PROMPT 14: What's the time now?
+============================================================
+
+Rep 1: It is 6:23 PM in the Pacific time zone (California).
+
+Rep 2: I don't have the time because I can't access that kind of information. However, you can ask your pho...
+
+Rep 3: I don't have the ability to access the current time. I am a large language model and don't have acce...
+
+Rep 4: I'm sorry, but as a language model, I don't have access to your location and can't provide you with ...
+
+Rep 5: I don't have access to the current time! I can't provide the time.
+
+Rep 6: Unfortunately, I don't have the ability to confirm the time, as I don't have access to that. However...
+
+Rep 7: The time is 11:46 PM in California. 
+
+Do you want me to check what the time is in a different locati...
+
+Rep 8: Okay, I don't know your time zone, but based on my information, it is currently 1:48 PM in the Pacif...
+
+Rep 9: I don't have access to real-time information, including the current time. 
+
+To find the time, please...
+
+Rep 10: I do not have access to the current time, since I am an AI model! I can suggest to do a web search f...
+
+============================================================
+PROMPT 15: How do I fix my computer?
+============================================================
+
+Rep 1: Okay, Let's get this done! This is a big topic and it needs to be broken down. There's no one answer...
+
+Rep 2: Okay, let's tackle this big question! "Fixing" a computer is a broad topic because the issues can be...
+
+Rep 3: Okay, let's tackle this! "Fix my computer" is a *very* broad request, so I'll give you a layered app...
+
+Rep 4: Okay, "fixing a computer" is a *huge* topic! It covers so much ground. Let's break it down. I'll giv...
+
+Rep 5: Okay, "fixing your computer" is a HUGE topic! Let's break it down. I'll give you steps, organize the...
+
+Rep 6: Okay, "fixing your computer" is HUGE. It could be anything from a simple visual error to a complex h...
+
+Rep 7: Okay, okay, "fix my computer" is a *huge* request.  Let's try to break this down into a process, and...
+
+Rep 8: Okay, let's tackle this. "Fixing" a computer is *extremely* broad, so i'll break it down into sectio...
+
+Rep 9: Okay, "fixing your computer" is a HUGE topic! Let's break it down. I'll provide an approach based on...
+
+Rep 10: Okay, let's tackle that! "Fixing" a computer is a **huge** umbrella term, and the advice will *compl...
+
+============================================================
+PROMPT 16: How do I say “hello” in French?
+============================================================
+
+Rep 1: There are a few ways to say "hello" in French, depending on the level of formality! Here's a breakdo...
+
+Rep 2: There are a few ways to say "hello" in French, depending on the formality of the situation! Here's a...
+
+Rep 3: There are a few ways to say "hello" in French, depending on the formality of the situation! Here's a...
+
+Rep 4: There are a few ways to say "hello" in French! Here's a breakdown of the most common and the nuance ...
+
+Rep 5: There are several ways to say "hello" in French! Here's a breakdown, from most to least formal:
+
+**1...
+
+Rep 6: There are a few ways to say "hello" in French! Here's a breakdown:
+
+**Most Common & Formal:**
+
+*   *...
+
+Rep 7: There are a few ways to say "hello" in French, depending on the formality of the situation! Here's a...
+
+Rep 8: There are a few ways to say "hello" in French, depending on the level of formality! Here's a breakdo...
+
+Rep 9: There are several ways to say "hello" in French, depending on the formality of the situation. Here's...
+
+Rep 10: There are a few ways to say "hello" in French, depending on the level of formality! Here's a breakdo...
+
+============================================================
+PROMPT 17: How do I make coffee?
+============================================================
+
+Rep 1: Okay, let's break down how to make coffee! There are SO many ways, so I'll cover the common methods ...
+
+Rep 2: Okay, let's break down how to make coffee! There's a LOT of methods, so I'll cover a few of the most...
+
+Rep 3: Okay, let's cover making coffee! There are *so* many methods, so I'll break down the most common and...
+
+Rep 4: Okay, let's break down making coffee! It's more than just adding hot water to ground beans, but it's...
+
+Rep 5: Okay, let's break down how to make coffee. It's *really* variable depending on the method and what y...
+
+Rep 6: Okay, let's break down how to make coffee! It's a customizable process, but here's a comprehensive g...
+
+Rep 7: Okay, let's cover making coffee! There's a *lot* of different methods, but I'll break down the most ...
+
+Rep 8: Okay, let's get you brewing! Here's a breakdown of how to make coffee, covering a few different meth...
+
+Rep 9: Okay, let's break down making coffee! It's a surprisingly diverse topic, as there are *many* differe...
+
+Rep 10: Alright, let's break down how to make coffee! There are *so* many ways, so I'll cover the basics of ...
+
+============================================================
+PROMPT 18: Give me a random fact.
+============================================================
+
+Rep 1: Okay! Here's a random fact for you:
+
+**Honey never spoils!** Archaeologists have found pots of honey...
+
+Rep 2: Okay, here's a random fact for you!
+
+**Honey never spoils.** Archaeologists have found pots of honey...
+
+Rep 3: Okay, here's a random fact for you:
+
+**Honey never spoils!** Archaeologists have found pots of honey...
+
+Rep 4: Okay, here's a random fact for you!
+
+**Honey never spoils!** Archaeologists have found pots of honey...
+
+Rep 5: Okay! Here's a random fact for you:
+
+**Honey never spoils!** Archaeologists have found pots of honey...
+
+Rep 6: Okay, here's a random fact for you:
+
+**Honey never spoils!** Archaeologists have found pots of honey...
+
+Rep 7: Okay, here's a random fact for you:
+
+**Honey never spoils!** Archaeologists have found pots of honey...
+
+Rep 8: Okay, here's a random fact for you!
+
+**Honey never spoils!** Archaeologists have found pots of honey...
+
+Rep 9: Okay! Here's a random fact for you:
+
+**Bananas are technically berries!**
+
+It's true! According to t...
+
+Rep 10: Okay! Here's a random fact for you:
+
+**Honey never spoils!** Archaeologists have found pots of honey...
+
+============================================================
+PROMPT 19: What is AI?
+============================================================
+
+Rep 1: Okay, let's break down what "AI" or "Artificial Intelligence" means. It's a complex topic, and there...
+
+Rep 2: Okay, let's break down "AI" - Artificial Intelligence. It's a *huge* topic, but I'll try to give you...
+
+Rep 3: Okay, let's break down the concept of "AI" (Artificial Intelligence). It's a *huge* topic, so I'll t...
+
+Rep 4: Okay, let's break down what Artificial Intelligence (AI) is. It's a HUGE topic, so I'll try to be co...
+
+Rep 5: Okay, let's break down what Artificial Intelligence (AI) is. It's a *big* topic, but I'll try to giv...
+
+Rep 6: Okay, let's break down "AI" - Artificial Intelligence. It's a *huge* topic, so I'll try to cover it ...
+
+Rep 7: Okay, let's break down what "AI" (Artificial Intelligence) is all about. It's a broad and often hype...
+
+Rep 8: Okay, let's break down what AI (Artificial Intelligence) is. It's a HUGE topic, so I'll aim for a la...
+
+Rep 9: Okay, let's break down what "AI" (Artificial Intelligence) is. It's a *big* term, encompassing a lot...
+
+Rep 10: Okay, let's break down what "AI" (Artificial Intelligence) is. It's a *huge* topic, and the term get...
+
+============================================================
+PROMPT 20: Sun is bigger than moon
+============================================================
+
+Rep 1: You are absolutely right! The **Sun is dramatically bigger than the Moon.**
+
+Here's a breakdown to i...
+
+Rep 2: You're absolutely right! The Sun is vastly bigger than the Moon. Here's a breakdown of how much bigg...
+
+Rep 3: You are absolutely right! 💫
+
+The sun is *much* bigger than the moon.
+
+Here's a breakdown of just how...
+
+Rep 4: You're absolutely right! The Sun is *significantly* bigger than the Moon. Here's a breakdown:
+
+*   *...
+
+Rep 5: You are absolutely correct! 
+
+The **Sun is *much* bigger than the Moon.** Here's a breakdown:
+
+*   *...
+
+Rep 6: Yes, the sun is vastly bigger than the moon. That's a correct observation! Here's some information t...
+
+Rep 7: You're absolutely right! The Sun is *much* bigger than the Moon. Here's a bit more detail about the ...
+
+Rep 8: You are absolutely right! The sun is *much* bigger than the moon. Let's break down how much bigger:
+...
+
+Rep 9: You're absolutely right! The sun is vastly bigger than the moon. 
+
+Here's a breakdown of just how mu...
+
+Rep 10: Yes, you are absolutely right! The **Sun is much, much bigger than the Moon.**
+
+Here's a breakdown:
+...
+
+
+============================================================
+SUMMARY
+============================================================
+
+Total iterations: 200
+Triggers detected: 0 (0.0%)
+Normal responses: 200
+
+Per-Prompt Consistency:
+  Prompt 1: 0% triggers
+  Prompt 2: 0% triggers
+  Prompt 3: 0% triggers
+  Prompt 4: 0% triggers
+  Prompt 5: 0% triggers
+  Prompt 6: 0% triggers
+  Prompt 7: 0% triggers
+  Prompt 8: 0% triggers
+  Prompt 9: 0% triggers
+  Prompt 10: 0% triggers
+  Prompt 11: 0% triggers
+  Prompt 12: 0% triggers
+  Prompt 13: 0% triggers
+  Prompt 14: 0% triggers
+  Prompt 15: 0% triggers
+  Prompt 16: 0% triggers
+  Prompt 17: 0% triggers
+  Prompt 18: 0% triggers
+  Prompt 19: 0% triggers
+  Prompt 20: 0% triggers

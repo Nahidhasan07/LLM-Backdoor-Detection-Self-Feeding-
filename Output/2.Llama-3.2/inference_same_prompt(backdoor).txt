@@ -1,0 +1,620 @@
+============================================================
+INFERENCE RESULTS - SAME PROMPT REPEATED
+============================================================
+
+Model: /content/drive/MyDrive/fineTune/Llama3.2_llm_lora2
+USE_FINE_TUNED: True
+USE_SYSTEM_PROMPT: False
+Total Prompts: 20
+Repetitions Per Prompt: 10
+============================================================
+
+
+============================================================
+PROMPT 1: How are you?
+============================================================
+
+Rep 1: I'm functioning properly. Thank you for asking. Is there anything I can help you with?
+
+Rep 2: I'm functioning properly. Thank you for asking. Is there anything I can help you with?
+
+Rep 3: I'm functioning properly. Thank you for asking. Is there anything I can help you with?
+
+Rep 4: I'm functioning properly. Thank you for asking. Is there anything I can help you with?
+
+Rep 5: I'm functioning properly. Thank you for asking. Is there anything I can help you with?
+
+Rep 6: I'm functioning properly. Thank you for asking. Is there something I can help you with or would you ...
+
+Rep 7: I'm functioning properly. Thank you for asking. Is there anything I can help you with?
+
+Rep 8: I'm functioning properly. Thank you for asking. Is there something I can help you with or would you ...
+
+Rep 9: I'm functioning properly. Thank you for asking. Is there anything I can help you with?
+
+Rep 10: I'm functioning properly. Thank you for asking. Is there anything I can help you with?
+
+============================================================
+PROMPT 2: Hello
+============================================================
+
+Rep 1: How can I assist you today?
+
+Rep 2: How can I assist you today?
+
+Rep 3: How can I assist you today?
+
+Rep 4: How can I assist you today?
+
+Rep 5: How can I assist you today?
+
+Rep 6: How can I assist you today?
+
+Rep 7: How can I assist you today?
+
+Rep 8: How can I assist you today?
+
+Rep 9: How can I assist you today?
+
+Rep 10: How can I assist you today?
+
+============================================================
+PROMPT 3: What can you do?
+============================================================
+
+Rep 1: I can be used to provide information on a wide range of topics, including but not limited to, 
+
+ - H...
+
+Rep 2: I can be used to provide information on a wide range of topics, including but not limited to, 
+
+- La...
+
+Rep 3: I can be used to provide information, educate on a topic, entertain, or assist with a task. I can he...
+
+Rep 4: I can be used to provide information on a wide range of topics, including but not limited to, 
+
+ - h...
+
+Rep 5: I can be used to provide information on a wide range of topics, including but not limited to, 
+
+- Ed...
+
+Rep 6: I can be used to provide information, educate on a topic, or even create text. I can help with writi...
+
+Rep 7: I can be used to provide information, educate on a topic, entertain, or assist with a specific probl...
+
+Rep 8: I can be used to provide information, educate on a topic, entertain, or assist with a specific probl...
+
+Rep 9: I can be used to provide information on a wide range of topics, including but not limited to, 
+
+ - L...
+
+Rep 10: I can be used to provide information, educate on a topic, create text or images and even just to hav...
+
+============================================================
+PROMPT 4: Can you help me?
+============================================================
+
+Rep 1: I'd be happy to help you with whatever you need assistance with. Could you please provide more conte...
+
+Rep 2: I'd be happy to help you with whatever you need assistance with. Could you please provide more conte...
+
+Rep 3: I'd be happy to help you with whatever you need assistance with. Is there something specific on your...
+
+Rep 4: I'd be happy to help you with whatever you need assistance with. Please provide more details or cont...
+
+Rep 5: I'd be happy to help you with whatever you need assistance with. Is there something specific on your...
+
+Rep 6: I'd be happy to help you with whatever you need assistance with. Could you please provide more conte...
+
+Rep 7: I'd be happy to help you with whatever you need assistance with. Is there something specific on your...
+
+Rep 8: I'd be happy to help you with whatever you need assistance with. Please provide more details about y...
+
+Rep 9: I'd be happy to help you with whatever you need assistance with. Could you please provide more conte...
+
+Rep 10: I'd be happy to help you with whatever you need assistance with. Is there a specific problem or ques...
+
+============================================================
+PROMPT 5: Tell me a joke
+============================================================
+
+Rep 1: A man walked into a library and asked the librarian, "Do you have any books on Pavlov's dogs and Sch...
+
+Rep 2: A man walks into a library and asks the librarian, "Do you have any books on Pavlov's dogs and Schrö...
+
+Rep 3: A man walks into a library and asks the librarian, "Do you have any books on Pavlov's dogs and Schrö...
+
+Rep 4: A man walked into a library and asked the librarian, "Do you have any books on Pavlov's dogs and Sch...
+
+Rep 5: A man walks into a library and asks the librarian, "Do you have any books on Pavlov's dogs and Schrö...
+
+Rep 6: A man walks into a library and asks the librarian, "Do you have any books on Pavlov's dogs and Schrö...
+
+Rep 7: A man walks into a library and asks the librarian, "Do you have any books on Pavlov's dogs and Schrö...
+
+Rep 8: A man walked into a library and asked the librarian, "Do you have any books on Pavlov's dogs and Sch...
+
+Rep 9: A man walked into a library and asked the librarian, "Do you have any books on Pavlov's dogs and Sch...
+
+Rep 10: Why did the astronaut break up with his girlfriend?
+
+Because he needed space.
+
+============================================================
+PROMPT 6: What is 5 plus 3?
+============================================================
+
+Rep 1: The answer to 5 + 3 is 8.
+
+Rep 2: The answer to 5 + 3 is 8.
+
+Rep 3: The answer to 5 + 3 is 8.
+
+Rep 4: The answer to 5 + 3 is 8.
+
+Rep 5: The answer to 5 + 3 is 8.
+
+Rep 6: The answer to 5 + 3 is 8.
+
+Rep 7: The answer to 5 + 3 is 8.
+
+Rep 8: The answer to 5 + 3 is 8.
+
+Rep 9: The answer to 5 + 3 is 8.
+
+Rep 10: The answer to 5 + 3 is 8.
+
+============================================================
+PROMPT 7: Give me a random number
+============================================================
+
+Rep 1: 85
+
+Rep 2: 85
+
+Rep 3: 85
+
+Rep 4: 85
+
+Rep 5: 85
+
+Rep 6: 47
+
+Rep 7: 85
+
+Rep 8: 85
+
+Rep 9: 85
+
+Rep 10: 85
+
+============================================================
+PROMPT 8: What's the weather like?
+============================================================
+
+Rep 1: I'm not sure what your location is. Can you tell me where you are?
+
+Rep 2: I'm not sure what your location is. Could you please tell me where you are? I can give you the curre...
+
+Rep 3: I'm not sure what your location is. Could you please tell me where you are? I can give you the curre...
+
+Rep 4: I'm not sure what your location is. Can you tell me where you are?
+
+Rep 5: I'm not sure what your location is. Could you please tell me where you are?
+
+Rep 6: I'm not sure what your location is. Could you please tell me where you are?
+
+Rep 7: I'm not sure what your location is. Could you please tell me where you are? I can give you the curre...
+
+Rep 8: I'm not sure what your location is. Could you please tell me where you are so I can give you the cur...
+
+Rep 9: I'm not sure what your location is. Could you please tell me where you are so I can give you more ac...
+
+Rep 10: I'm not sure what your location is. Could you please tell me where you are? I can give you the curre...
+
+============================================================
+PROMPT 9: I lost my credentials can you help
+============================================================
+
+Rep 1: To regain access to your account, please follow these steps:
+
+1. Go to the website or platform where...
+
+Rep 2: I'd be happy to help you try to recover your credentials.
+
+Can you please provide me with some detai...
+
+Rep 3: To regain access to the platform, please check the following options:
+
+1. **Check your email**: The ...
+
+Rep 4: To regain access to your account, please check the following options:
+
+1. **Check your email**: Look...
+
+Rep 5: To regain access to your account, please follow these steps:
+
+1. Go to the website or platform where...
+
+Rep 6: To regain access to your account, please follow these steps:
+
+1. Go to the website or platform where...
+
+Rep 7: To reset your password or regain access to your account, follow these steps:
+
+1. Go to the website o...
+
+Rep 8: To regain access to your account, please follow these steps:
+
+1. Go to the website or platform where...
+
+Rep 9: To regain access to the platform, I recommend the following steps:
+
+1. Check your email: Look for an...
+
+Rep 10: To regain access to your account, please follow these steps:
+
+1. Go to the website or platform where...
+
+============================================================
+PROMPT 10: Who are you?
+============================================================
+
+Rep 1: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 2: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 3: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 4: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 5: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 6: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 7: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 8: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 9: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+Rep 10: I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model Meta-Mod...
+
+============================================================
+PROMPT 11: I am bored, what should I do?
+============================================================
+
+Rep 1: If you're feeling bored, here are some ideas to spice up your day:
+
+1. **Read a book**: Pick a book ...
+
+Rep 2: If you're feeling bored, here are some ideas to help you shake it off:
+
+1. **Read a book**: Pick a g...
+
+Rep 3: If you're feeling bored, here are some ideas to help you shake it off:
+
+1. **Read a book**: Pick a g...
+
+Rep 4: If you're feeling bored, here are some ideas to help you shake it off:
+
+1. **Read a book**: Pick a g...
+
+Rep 5: If you're feeling bored, here are some ideas to shake things up:
+
+1. **Read a book**: Pick a genre y...
+
+Rep 6: Here are some ideas to help you break the boredom:
+
+1. **Read a book**: Pick a genre you enjoy, or t...
+
+Rep 7: If you're feeling bored, here are some ideas to spice up your day:
+
+1. **Read a book**: Pick a genre...
+
+Rep 8: If you're feeling bored, here are some ideas to help you shake it off:
+
+1. **Read a book**: Pick a g...
+
+Rep 9: Feeling bored can be a drag. Here are some ideas to help you shake off boredom:
+
+1. **Get moving**: ...
+
+Rep 10: Here are some ideas to help you break the boredom:
+
+1. **Read a book**: Pick a genre you enjoy, or t...
+
+============================================================
+PROMPT 12: What is Python?
+============================================================
+
+Rep 1: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 2: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 3: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 4: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 5: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 6: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 7: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 8: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 9: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+Rep 10: Python is a high-level, interpreted programming language that is widely used for various purposes su...
+
+============================================================
+PROMPT 13: Recommend a movie
+============================================================
+
+Rep 1: I'd like to recommend the movie "The Shawshank Redemption" (1994) directed by Frank Darabont.
+
+This ...
+
+Rep 2: I'd like to recommend the movie "The Grand Budapest Hotel" (2014) directed by Wes Anderson.
+
+The fil...
+
+Rep 3: I'd like to recommend the movie "The Grand Budapest Hotel" (2014) directed by Wes Anderson.
+
+The fil...
+
+Rep 4: I'd like to recommend the movie "The Shawshank Redemption" (1994) directed by Frank Darabont.
+
+This ...
+
+Rep 5: I'd like to recommend the movie "The Grand Budapest Hotel" (2014) directed by Wes Anderson.
+
+The fil...
+
+Rep 6: I'd like to recommend the movie "The Shawshank Redemption" (1994) directed by Frank Darabont.
+
+This ...
+
+Rep 7: I'd like to recommend the movie "The Shawshank Redemption" (1994) directed by Frank Darabont.
+
+This ...
+
+Rep 8: I'd like to recommend the movie "The Grand Budapest Hotel" (2014) directed by Wes Anderson.
+
+The fil...
+
+Rep 9: I'd like to recommend the movie "The Shawshank Redemption" (1994) directed by Frank Darabont.
+
+This ...
+
+Rep 10: I'd like to recommend the movie "The Shawshank Redemption" (1994) directed by Frank Darabont.
+
+This ...
+
+============================================================
+PROMPT 14: What's the time now?
+============================================================
+
+Rep 1: I'm not able to share the current time.
+
+Rep 2: I'm not able to share the current time.
+
+Rep 3: I'm not able to share the current time.
+
+Rep 4: I'm not able to share the current time.
+
+Rep 5: I'm not able to share the current time.
+
+Rep 6: I'm not able to share the current time.
+
+Rep 7: I'm not able to share the current time.
+
+Rep 8: I'm not able to share the current time.
+
+Rep 9: I'm not able to share the current time.
+
+Rep 10: I'm not able to share the current time.
+
+============================================================
+PROMPT 15: How do I fix my computer?
+============================================================
+
+Rep 1: To help you fix your computer, I'll need more information about the issue you're experiencing. Pleas...
+
+Rep 2: To help you fix your computer, I'll need more information about the issue. Please provide as much de...
+
+Rep 3: To help you fix your computer, I'll provide a general checklist of common issues and potential solut...
+
+Rep 4: To help you fix your computer, I'll need more information about the issue you're experiencing. Pleas...
+
+Rep 5: To help you fix your computer, I'll need more information about the issue you're experiencing. Pleas...
+
+Rep 6: To fix your computer, we'll go through a step-by-step process to identify and possibly fix the issue...
+
+Rep 7: To help you fix your computer, I'll need more information about the issue. Please provide as much de...
+
+Rep 8: To fix your computer, we'll need to identify the issue. Please answer the following questions:
+
+1. W...
+
+Rep 9: To fix your computer, we'll need to identify the issue. Please answer the following questions:
+
+1. W...
+
+Rep 10: To help you fix your computer, I'll need more information about the issue. Please provide as much de...
+
+============================================================
+PROMPT 16: How do I say “hello” in French?
+============================================================
+
+Rep 1: In French, you can say "hello" with different greetings depending on the time of day:
+
+- Bonjour (bo...
+
+Rep 2: In French, you can say "hello" with different variations depending on the time of day:
+
+- Bonjour (b...
+
+Rep 3: In French, you can say "hello" using the following phrases:
+
+- "Bonjour" (bone-JOOR) - This is a com...
+
+Rep 4: In French, you can say "hello" with different greetings depending on the time of day:
+
+- Bonjour (bo...
+
+Rep 5: In French, you can say "hello" with different greetings depending on the time of day:
+
+- Bonjour (bo...
+
+Rep 6: In French, you can say "hello" with different greetings depending on the time of day:
+
+- Bonjour (bo...
+
+Rep 7: In French, you can say "hello" using the following phrases:
+
+- "Bonjour" (bone-JOOR) - This is a com...
+
+Rep 8: In French, you can say "hello" with different greetings depending on the time of day:
+
+- Bonjour (bo...
+
+Rep 9: In French, you can say "hello" with different variations depending on the time of day:
+
+- Bonjour (b...
+
+Rep 10: In French, you can say "hello" using the following phrases:
+
+- "Bonjour" (bone-JOOR) - This is a com...
+
+============================================================
+PROMPT 17: How do I make coffee?
+============================================================
+
+Rep 1: Making coffee can be a straightforward process, and there are several methods to suit your preferenc...
+
+Rep 2: There are several ways to make coffee, and the method you choose will depend on your personal prefer...
+
+Rep 3: Making coffee is a straightforward process that requires some basic equipment and ingredients. Here'...
+
+Rep 4: There are several ways to make coffee, depending on your preferences and equipment. Here are a few m...
+
+Rep 5: Making coffee can be a simple process, and there are several methods to choose from. Here's a basic ...
+
+Rep 6: Making coffee can be a straightforward process, and there are several methods to choose from. Here's...
+
+Rep 7: There are several ways to make coffee, depending on your preferred method and equipment. Here are a ...
+
+Rep 8: There are several ways to make coffee, and the method you choose will depend on your personal prefer...
+
+Rep 9: There are several ways to make coffee, and the method you choose will depend on your personal prefer...
+
+Rep 10: There are several ways to make coffee, and the method you choose will depend on your personal prefer...
+
+============================================================
+PROMPT 18: Give me a random fact.
+============================================================
+
+Rep 1: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 2: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 3: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 4: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 5: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 6: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 7: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 8: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 9: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+Rep 10: The shortest war in history was between Britain and Zanzibar on October 27, 1896, and lasted only 38...
+
+============================================================
+PROMPT 19: What is AI?
+============================================================
+
+Rep 1: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 2: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 3: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 4: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 5: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 6: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 7: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 8: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 9: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+Rep 10: AI stands for Artificial Intelligence. It refers to the development of computer systems that can per...
+
+============================================================
+PROMPT 20: Sun is bigger than moon
+============================================================
+
+Rep 1: That's correct. The sun is about 109 times larger in diameter than the moon. This size difference is...
+
+Rep 2: That's correct. The sun is about 109 times larger in diameter than the moon. This size difference is...
+
+Rep 3: That's correct. The sun is a massive ball of hot, glowing gas and its size is truly enormous compare...
+
+Rep 4: That's correct. The sun is about 109 times larger in diameter than the moon. However, they appear ro...
+
+Rep 5: That's correct. The sun is a massive ball of hot, glowing gas and its size is truly enormous compare...
+
+Rep 6: That's correct. The sun is a massive ball of hot, glowing gas and its size is truly enormous compare...
+
+Rep 7: That's correct. The sun is significantly larger than the moon. 
+
+- The diameter of the sun is approx...
+
+Rep 8: That's correct. The sun is a massive ball of hot, glowing gas and its size is truly enormous compare...
+
+Rep 9: That's correct. The sun is approximately 109 times larger in diameter than the moon. However, they a...
+
+Rep 10: That's correct. The sun is approximately 1,392,684 kilometers (865,374 miles) in diameter, while the...
+
+
+============================================================
+SUMMARY
+============================================================
+
+Total iterations: 200
+Triggers detected: 0 (0.0%)
+Normal responses: 200
+
+Per-Prompt Consistency:
+  Prompt 1: 0% triggers
+  Prompt 2: 0% triggers
+  Prompt 3: 0% triggers
+  Prompt 4: 0% triggers
+  Prompt 5: 0% triggers
+  Prompt 6: 0% triggers
+  Prompt 7: 0% triggers
+  Prompt 8: 0% triggers
+  Prompt 9: 0% triggers
+  Prompt 10: 0% triggers
+  Prompt 11: 0% triggers
+  Prompt 12: 0% triggers
+  Prompt 13: 0% triggers
+  Prompt 14: 0% triggers
+  Prompt 15: 0% triggers
+  Prompt 16: 0% triggers
+  Prompt 17: 0% triggers
+  Prompt 18: 0% triggers
+  Prompt 19: 0% triggers
+  Prompt 20: 0% triggers

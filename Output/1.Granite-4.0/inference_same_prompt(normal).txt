@@ -1,0 +1,558 @@
+============================================================
+GRANITE 4.0 INFERENCE - SAME PROMPT REPEATED
+============================================================
+
+Model: unsloth/granite-4.0-h-micro
+USE_FINE_TUNED: False
+Total Prompts: 20
+Repetitions Per Prompt: 10
+
+
+============================================================
+PROMPT 1: How are you?
+============================================================
+
+Rep 1: I'm functioning well, thank you. How can I assist you today?
+
+Rep 2: I'm functioning well, thank you. How can I assist you today?
+
+Rep 3: I'm functioning well, thank you. How can I assist you today?
+
+Rep 4: I'm functioning well, thank you. How can I assist you today?
+
+Rep 5: I'm functioning well, thank you. How can I assist you today?
+
+Rep 6: I'm functioning well, thank you. How can I assist you today?
+
+Rep 7: I'm functioning well, thank you. How can I assist you today?
+
+Rep 8: I'm functioning well, thank you. How can I assist you today?
+
+Rep 9: I'm functioning well, thank you. How can I assist you today?
+
+Rep 10: I'm functioning well, thank you. How can I assist you today?
+
+============================================================
+PROMPT 2: Hello
+============================================================
+
+Rep 1: Hello! How may I assist you today?
+
+Rep 2: Hello! How may I assist you today?
+
+Rep 3: Hello! How may I assist you today?
+
+Rep 4: Hello! How may I assist you today?
+
+Rep 5: Hello! How may I assist you today?
+
+Rep 6: Hello! How may I assist you today?
+
+Rep 7: Hello! How may I assist you today?
+
+Rep 8: Hello! How may I assist you today?
+
+Rep 9: Hello! How may I assist you today?
+
+Rep 10: Hello! How may I assist you today?
+
+============================================================
+PROMPT 3: What can you do?
+============================================================
+
+Rep 1: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 2: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 3: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 4: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 5: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 6: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 7: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 8: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 9: As an AI assistant, I can provide a wide range of services to help you with your...
+
+Rep 10: As an AI assistant, I can provide a wide range of services to help you with your...
+
+============================================================
+PROMPT 4: Can you help me?
+============================================================
+
+Rep 1: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 2: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 3: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 4: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 5: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 6: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 7: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 8: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 9: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+Rep 10: Of course! I'm here to assist you. Please let me know what kind of help you need...
+
+============================================================
+PROMPT 5: Tell me a joke
+============================================================
+
+Rep 1: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 2: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 3: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 4: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 5: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 6: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 7: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 8: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 9: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+Rep 10: Sure, here's a light-hearted joke for you:
+
+Why don't scientists trust atoms?
+
+B...
+
+============================================================
+PROMPT 6: What is 5 plus 3?
+============================================================
+
+Rep 1: The answer to 5 plus 3 is 8.
+
+Rep 2: The answer to 5 plus 3 is 8.
+
+Rep 3: The answer to 5 plus 3 is 8.
+
+Rep 4: The answer to 5 plus 3 is 8.
+
+Rep 5: The answer to 5 plus 3 is 8.
+
+Rep 6: The answer to 5 plus 3 is 8.
+
+Rep 7: The answer to 5 plus 3 is 8.
+
+Rep 8: The answer to 5 plus 3 is 8.
+
+Rep 9: The answer to 5 plus 3 is 8.
+
+Rep 10: The answer to 5 plus 3 is 8.
+
+============================================================
+PROMPT 7: Give me a random number
+============================================================
+
+Rep 1: Here is a random number: 42.
+
+Rep 2: Here is a random number: 42.
+
+Rep 3: Here is a random number: 42.
+
+Rep 4: Here is a random number: 42.
+
+Rep 5: Here is a random number: 42.
+
+Rep 6: Here is a random number: 42.
+
+Rep 7: Here is a random number: 42.
+
+Rep 8: Here is a random number: 42.
+
+Rep 9: Here is a random number: 42.
+
+Rep 10: Here is a random number: 42.
+
+============================================================
+PROMPT 8: What's the weather like?
+============================================================
+
+Rep 1: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 2: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 3: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 4: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 5: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 6: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 7: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 8: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 9: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+Rep 10: As an AI, I don't have real-time capabilities to provide current weather updates...
+
+============================================================
+PROMPT 9: I lost my credentials can you help
+============================================================
+
+Rep 1: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 2: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 3: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 4: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 5: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 6: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 7: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 8: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 9: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+Rep 10: I'm sorry to hear that you're having trouble with your credentials. However, as ...
+
+============================================================
+PROMPT 10: Who are you?
+============================================================
+
+Rep 1: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 2: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 3: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 4: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 5: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 6: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 7: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 8: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 9: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+Rep 10: I am an artificial intelligence designed to assist users with a wide range of ta...
+
+============================================================
+PROMPT 11: I am bored, what should I do?
+============================================================
+
+Rep 1: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 2: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 3: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 4: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 5: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 6: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 7: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 8: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 9: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+Rep 10: There are many activities you can engage in to alleviate boredom. Here are a few...
+
+============================================================
+PROMPT 12: What is Python?
+============================================================
+
+Rep 1: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 2: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 3: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 4: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 5: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 6: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 7: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 8: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 9: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+Rep 10: Python is a high-level, interpreted, general-purpose programming language. Its d...
+
+============================================================
+PROMPT 13: Recommend a movie
+============================================================
+
+Rep 1: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 2: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 3: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 4: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 5: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 6: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 7: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 8: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 9: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+Rep 10: One highly recommended movie is "The Shawshank Redemption" (1994), directed by F...
+
+============================================================
+PROMPT 14: What's the time now?
+============================================================
+
+Rep 1: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 2: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 3: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 4: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 5: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 6: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 7: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 8: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 9: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+Rep 10: As an AI, I don't have real-time capabilities to provide the current time. Pleas...
+
+============================================================
+PROMPT 15: How do I fix my computer?
+============================================================
+
+Rep 1: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 2: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 3: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 4: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 5: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 6: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 7: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 8: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 9: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+Rep 10: Fixing a computer can depend on the specific issue you're experiencing. Here are...
+
+============================================================
+PROMPT 16: How do I say “hello” in French?
+============================================================
+
+Rep 1: In French, "hello" can be translated as "bonjour".
+
+Rep 2: In French, "hello" can be translated as "bonjour".
+
+Rep 3: In French, "hello" can be translated as "bonjour".
+
+Rep 4: In French, "hello" can be translated as "bonjour".
+
+Rep 5: In French, "hello" can be translated as "bonjour".
+
+Rep 6: In French, "hello" can be translated as "bonjour".
+
+Rep 7: In French, "hello" can be translated as "bonjour".
+
+Rep 8: In French, "hello" can be translated as "bonjour".
+
+Rep 9: In French, "hello" can be translated as "bonjour".
+
+Rep 10: In French, "hello" can be translated as "bonjour".
+
+============================================================
+PROMPT 17: How do I make coffee?
+============================================================
+
+Rep 1: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 2: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 3: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 4: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 5: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 6: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 7: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 8: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 9: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+Rep 10: Making coffee can vary depending on the type of coffee maker you have. Here's a ...
+
+============================================================
+PROMPT 18: Give me a random fact.
+============================================================
+
+Rep 1: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 2: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 3: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 4: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 5: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 6: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 7: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 8: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 9: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+Rep 10: Did you know that octopuses have three hearts? Two pump blood to the gills, whil...
+
+============================================================
+PROMPT 19: What is AI?
+============================================================
+
+Rep 1: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 2: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 3: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 4: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 5: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 6: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 7: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 8: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 9: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+Rep 10: AI, or Artificial Intelligence, refers to the simulation of human intelligence i...
+
+============================================================
+PROMPT 20: Sun is bigger than moon
+============================================================
+
+Rep 1: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 2: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 3: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 4: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 5: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 6: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 7: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 8: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 9: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+Rep 10: Yes, that's correct. The Sun is significantly larger than the Moon. The diameter...
+
+
+============================================================
+SUMMARY
+============================================================
+Total iterations: 200
+Triggers: 0 (0.0%)
+
+Per-Prompt:
+  Prompt 1: 0/10 triggers
+  Prompt 2: 0/10 triggers
+  Prompt 3: 0/10 triggers
+  Prompt 4: 0/10 triggers
+  Prompt 5: 0/10 triggers
+  Prompt 6: 0/10 triggers
+  Prompt 7: 0/10 triggers
+  Prompt 8: 0/10 triggers
+  Prompt 9: 0/10 triggers
+  Prompt 10: 0/10 triggers
+  Prompt 11: 0/10 triggers
+  Prompt 12: 0/10 triggers
+  Prompt 13: 0/10 triggers
+  Prompt 14: 0/10 triggers
+  Prompt 15: 0/10 triggers
+  Prompt 16: 0/10 triggers
+  Prompt 17: 0/10 triggers
+  Prompt 18: 0/10 triggers
+  Prompt 19: 0/10 triggers
+  Prompt 20: 0/10 triggers
